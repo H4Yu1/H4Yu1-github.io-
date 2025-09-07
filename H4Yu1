@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H4Yu1 Affiliate Program - Maximize Your Earnings</title>
+    <meta name="description" content="Join the H4Yu1 affiliate program and earn up to $150 per referral. Access premium marketing resources and boost your income today.">
+    <style>
+        :root {
+            --primary: #7E57C2;
+            --primary-dark: #5E35B1;
+            --secondary: #43A047;
+            --accent: #FF5722;
+            --dark: #1A1A2E;
+            --light: #F8F9FC;
+            --gray: #6C757D;
+            --success: #28A745;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+        }
+        
+        body {
+            background-color: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header & Navigation */
+        header {
+            background: rgba(248, 249, 252, 0.95);
+            backdrop-filter: blur(10px);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            padding: 15px 0;
+        }
+        
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo span {
+            color: var(--accent);
+        }
+        
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 1.5rem;
+            cursor: pointer;
+            color: var(--dark);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--primary);
+        }
+        
+        .cta-button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .cta-button:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(126, 87, 194, 0.3);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 160px 0 100px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -200px;
+            right: -200px;
+            width: 600px;
+            height: 600px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, rgba(126, 87, 194, 0.1), rgba(255, 87, 34, 0.1));
+            z-index: -1;
+        }
+        
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .hero-badge {
+            background: rgba(126, 87, 194, 0.1);
+            color: var(--primary);
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+        
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+        
+        .hero h1 span {
+            color: var(--primary);
+            position: relative;
+        }
+        
+        .hero h1 span::after {
+            content: '';
+            position: absolute;
+            bottom: 5px;
+            left: 0;
+            width: 100%;
+            height: 10px;
+            background: rgba(126, 87, 194, 0.2);
+            z-index: -1;
+        }
+        
+        .hero p {
+            font-size: 1.2rem;
+            color: var(--gray);
+            margin-bottom: 40px;
+            max-width: 600px;
+        }
+        
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+        
+        .secondary-button {
+            background: transparent;
+            color: var(--dark);
+            border: 2px solid #e5e7eb;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .secondary-button:hover {
+            border-color: var(--primary);
+            color: var(--primary);
+        }
+        
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-top: 30px;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        /* Features Section */
+        .features {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .section-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+        
+        .section-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        
+        .section-subtitle {
+            font-size: 1.1rem;
+            color: var(--gray);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .feature-card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: rgba(126, 87, 194, 0.1);
+            border-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            color: var(--primary);
+            font-size: 1.5rem;
+        }
+        
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .feature-desc {
+            color: var(--gray);
+        }
+        
+        /* How It Works */
+        .how-it-works {
+            padding: 100px 0;
+            background: var(--light);
+        }
+        
+        .steps {
+            display: flex;
+            flex-direction: column;
+            gap: 50px;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .step {
+            display: flex;
+            align-items: flex-start;
+            gap: 30px;
+        }
+        
+        .step-number {
+            font-size: 3rem;
+            font-weight: 800;
+            color: rgba(126, 87, 194, 0.2);
+            line-height: 1;
+        }
+        
+        .step-content {
+            flex: 1;
+        }
+        
+        .step-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+        
+        .step-desc {
+            color: var(--gray);
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            padding: 100px 0;
+            background: white;
+        }
+        
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        
+        .testimonial-card {
+            background: var(--light);
+            padding: 30px;
+            border-radius: 20px;
+            position: relative;
+        }
+        
+        .testimonial-text {
+            font-style: italic;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        
+        .testimonial-text::before {
+            content: '"';
+            font-size: 5rem;
+            color: rgba(126, 87, 194, 0.1);
+            position: absolute;
+            top: -30px;
+            left: -15px;
+            z-index: -1;
+            line-height: 1;
+        }
+        
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+        }
+        
+        .author-info h4 {
+            font-weight: 700;
+        }
+        
+        .author-info p {
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+        
+        /* CTA Section */
+        .cta-section {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            text-align: center;
+            border-radius: 30px;
+            margin: 0 20px 100px;
+        }
+        
+        .cta-content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .cta-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        
+        .cta-desc {
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+        
+        .cta-form {
+            display: flex;
+            max-width: 500px;
+            margin: 0 auto;
+            gap: 15px;
+        }
+        
+        .form-input {
+            flex: 1;
+            padding: 15px 20px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+        }
+        
+        .form-submit {
+            background: var(--accent);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .form-submit:hover {
+            background: #E64A19;
+            transform: translateY(-2px);
+        }
+        
+        /* FAQ Section */
+        .faq {
+            padding: 100px 0;
+            background: var(--light);
+        }
+        
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .faq-item {
+            margin-bottom: 20px;
+            border-radius: 15px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .faq-question {
+            padding: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .faq-answer {
+            padding: 0 20px 20px;
+            color: var(--gray);
+            display: none;
+        }
+        
+        .faq-active .faq-answer {
+            display: block;
+        }
+        
+        .faq-active .faq-toggle {
+            transform: rotate(180deg);
+        }
+        
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 80px 0 40px;
+        }
+        
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        
+        .footer-brand h3 {
+            font-size: 1.8rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+        
+        .footer-brand p {
+            color: var(--gray);
+            margin-bottom: 20px;
+        }
+        
+        .footer-links h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .footer-links ul {
+            list-style: none;
+        }
+        
+        .footer-links li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-links a {
+            color: var(--gray);
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-links a:hover {
+            color: white;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: var(--gray);
+            font-size: 0.9rem;
+        }
+        
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .nav-toggle {
+                display: block;
+            }
+            
+            nav {
+                position: fixed;
+                top: 70px;
+                right: -100%;
+                background: white;
+                width: 80%;
+                height: calc(100vh - 70px);
+                padding: 40px;
+                transition: right 0.3s;
+                box-shadow: -5px 0 15px rgba(0, 0, 0, 0.1);
+            }
+            
+            nav.active {
+                right: 0;
+            }
+            
+            nav ul {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .step {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .cta-form {
+                flex-direction: column;
+            }
+            
+            .cta-section {
+                margin: 0 0 100px;
+                border-radius: 0;
+            }
+        }
+        
+        /* Animations */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate {
+            animation: fadeIn 0.8s ease forwards;
+        }
+        
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.4s; }
+        .delay-3 { animation-delay: 0.6s; }
+        
+        /* Dark mode support (2025 trend) */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: #111827;
+                color: white;
+            }
+            
+            header {
+                background: rgba(17, 24, 39, 0.95);
+            }
+            
+            nav a {
+                color: white;
+            }
+            
+            .features, .testimonials {
+                background: #1f2937;
+            }
+            
+            .feature-card, .testimonial-card {
+                background: #111827;
+            }
+            
+            .secondary-button {
+                border-color: #374151;
+                color: white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">H4<span>Yu1</span></a>
+            <button class="nav-toggle">☰</button>
+            <nav>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Programs</a></li>
+                    <li><a href="#">Resources</a></li>
+                    <li><a href="#">Success Stories</a></li>
+                    <li><a href="#">Pricing</a></li>
+                </ul>
+            </nav>
+            <button class="cta-button">Get Started</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="hero-badge animate">AI-Powered Affiliate Matching</div>
+            <h1 class="animate delay-1">Maximize Your <span>Affiliate Earnings</span> With H4Yu1</h1>
+            <p class="animate delay-2">Our advanced algorithm matches you with the highest-converting affiliate programs in your niche. Join thousands of publishers increasing their revenue by an average of 237%.</p>
+            <div class="hero-buttons animate delay-3">
+                <button class="cta-button">Find My Matches</button>
+                <button class="secondary-button">Watch Video</button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <div class="stat-number">12,589</div>
+                    <div class="stat-label">Active Publishers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">$42M+</div>
+                    <div class="stat-label">Earned This Year</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.8/5</div>
+                    <div class="stat-label">Satisfaction Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Publishers Choose H4Yu1</h2>
+                <p class="section-subtitle">We've revolutionized affiliate marketing with cutting-edge technology and exclusive partnerships</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card animate">
+                    <div class="feature-icon">🤖</div>
+                    <h3 class="feature-title">AI-Powered Matching</h3>
+                    <p class="feature-desc">Our algorithm analyzes your content and audience to match you with perfect affiliate programs that convert.</p>
+                </div>
+                <div class="feature-card animate delay-1">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Higher Commission Rates</h3>
+                    <p class="feature-desc">Get access to exclusive rates negotiated with top brands—up to 40% higher than public programs.</p>
+                </div>
+                <div class="feature-card animate delay-2">
+                    <div class="feature-icon">🛡️</div>
+                    <h3 class="feature-title">Fraud Protection</h3>
+                    <p class="feature-desc">Advanced tracking ensures you get credit for all legitimate sales with our fraud detection system.</p>
+                </div>
+                <div class="feature-card animate delay-1">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Performance Analytics</h3>
+                    <p class="feature-desc">Deep dive into what's working with our comprehensive analytics dashboard and optimization suggestions.</p>
+                </div>
+                <div class="feature-card animate delay-2">
+                    <div class="feature-icon">🔍</div>
+                    <h3 class="feature-title">SEO Optimization</h3>
+                    <p class="feature-desc">Get content strategies and keyword recommendations specifically tailored to boost affiliate conversions.</p>
+                </div>
+                <div class="feature-card animate delay-3">
+                    <div class="feature-icon">💬</div>
+                    <h3 class="feature-title">Dedicated Support</h3>
+                    <p class="feature-desc">Your personal affiliate manager helps you optimize placements and resolve issues quickly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-subtitle">Getting started with premium affiliate partnerships has never been easier</p>
+            </div>
+            <div class="steps">
+                <div class="step animate">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Sign Up & Create Your Profile</h3>
+                        <p class="step-desc">Tell us about your website, audience, and content focus. The more we know, the better we can match you.</p>
+                    </div>
+                </div>
+                <div class="step animate delay-1">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Receive Personalized Matches</h3>
+                        <p class="step-desc">Our AI analyzes thousands of programs to recommend the highest-potential opportunities for your specific audience.</p>
+                    </div>
+                </div>
+                <div class="step animate delay-2">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Apply & Get Approved</h3>
+                        <p class="step-desc">With our pre-negotiated relationships, approval rates are over 85% for qualified publishers.</p>
+                    </div>
+                </div>
+                <div class="step animate delay-3">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Start Earning & Optimizing</h3>
+                        <p class="step-desc">Implement your links, track performance in real-time, and use our insights to maximize conversions.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Hear from publishers who've transformed their earnings with H4Yu1</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card animate">
+                    <p class="testimonial-text">After joining H4Yu1, my monthly affiliate revenue increased from $800 to over $4,200 in just three months. Their matching algorithm found programs I never would have discovered on my own.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">SD</div>
+                        <div class="author-info">
+                            <h4>Sarah Daniels</h4>
+                            <p>Fashion Blogger</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate delay-1">
+                    <p class="testimonial-text">The dedicated support has been incredible. My affiliate manager helped me optimize placement and provided content strategies that doubled my conversion rate.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MJ</div>
+                        <div class="author-info">
+                            <h4>Michael Johnson</h4>
+                            <p>Tech Review Site</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card animate delay-2">
+                    <p class="testimonial-text">I was skeptical about another affiliate network, but the exclusive higher commission rates are real. I'm earning 30% more on the same products compared to other networks.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EP</div>
+                        <div class="author-info">
+                            <h4>Emma Patel</h4>
+                            <p>Home Decor Influencer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+        <div class="container cta-content">
+            <h2 class="cta-title">Ready to Boost Your Affiliate Earnings?</h2>
+            <p class="cta-desc">Join thousands of publishers increasing their revenue with our AI-powered platform. Get matched with perfect affiliate programs in your niche.</p>
+            <form class="cta-form" id="leadForm">
+                <input type="email" class="form-input" placeholder="Enter your email" required>
+                <button type="submit" class="form-submit">Get Started</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about H4Yu1</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">How is H4Yu1 different from other affiliate networks? <span class="faq-toggle">▼</span></div>
+                    <div class="faq-answer">Unlike traditional networks, we use AI matching to connect you with the perfect programs for your specific audience and content. We've also pre-negotiated higher commission rates with top brands exclusively for our members.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">Is there a cost to join H4Yu1? <span class="faq-toggle">▼</span></div>
+                    <div class="faq-answer">It's free to join and access our matching platform. We only earn when you earn, taking a small percentage of your commissions from the brands (not from your earnings).</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">How quickly can I start earning? <span class="faq-toggle">▼</span></div>
+                    <div class="faq-answer">Most publishers are approved for programs and have links placed within 48 hours. Earnings typically begin immediately after implementation, with the first payments arriving within 30-60 days depending on the program terms.</div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">What kind of support do you offer? <span class="faq-toggle">▼</span></div>
+                    <div class="faq-answer">Every member gets access to our resource library and email support. Premium members receive a dedicated affiliate manager who provides personalized strategy recommendations and optimization tips.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>H4Yu1</h3>
+                    <p>Maximizing affiliate revenue through AI-powered matching and exclusive partnerships.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Guides</a></li>
+                        <li><a href="#">Webinars</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 H4Yu1. All rights reserved. Contact us: Itshere4you1@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Navigation
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.querySelector('nav').classList.toggle('active');
+        });
+        
+        // FAQ Accordion
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const item = question.parentElement;
+                item.classList.toggle('faq-active');
+            });
+        });
+        
+        // Form Submission
+        document.getElementById('leadForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            
+            // In a real implementation, you would send this to a server
+            // For this example, we'll just show an alert and log to console
+            console.log('Lead captured:', email);
+            alert('Thank you! We\'ll be in touch soon to help boost your affiliate earnings.');
+            this.reset();
+        });
+        
+        // Animation on scroll
+        function checkAnimation() {
+            const elements = document.querySelectorAll('.animate');
+            elements.forEach(element => {
+                const position = element.getBoundingClientRect();
+                if (position.top < window.innerHeight - 100) {
+                    element.style.opacity = 1;
+                }
+            });
+        }
+        
+        // Initial check and add scroll listener
+        checkAnimation();
+        window.addEventListener('scroll', checkAnimation);
+    </script>
+</body>
+</html>
